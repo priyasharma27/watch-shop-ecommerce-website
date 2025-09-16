@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- title -->
+    <title>blog page</title>
+    <!-- external css -->
+    <link rel="stylesheet" href="../style.css/Style.css">
+</head>
+<!-- internal css -->
+<style>
+  /* BODY */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #000000;
+    color: #c55555;
+}
+.main-menu video {
+    width: 100%; /* Full-width video */
+    height: auto; /* Adjust height to maintain aspect ratio */
+    display: block; /* Ensures proper spacing after the video */
+}
+.text-overlay {
+    font-family: Arial, sans-serif;
+    position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #060321; /* Applying the dark purple color */
+    font-size: 4em; /* Increased font size */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+/* baxa */
+
+.flex-container {
+    display: flex;
+    /* flex-wrap: wrap; */
+    gap: 10px; /* Space between columns */
+    padding: 20px; /* Adds spacing around the columns */
+    background-color: #000000; /* Optional background for better visibility */
+}
+
+.flex-container > div {
+     flex: calc(33.33% ); /*3 equal-width columns */
+    background-color: #060321;
+    color: #ffffff;
+    padding: 15px;
+    border: 1px solid #000000;
+    text-align: center;
+}
+
+
+/* inside baxa */
+
+.container {
+    /* width: 50%; */
+    margin: auto;
+    /* overflow: hidden; */
+    padding: 20px;
+    background: #060321;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgb(0, 0, 0);
+    display: flex;
+    gap: 20px;
+}
+.blog-section {
+    background: #060321; 
+    border: 1px solid #000000;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgb(0, 0, 0);
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+   
+}
+.blog-section:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 4px 8px rgb(0, 0, 0,);
+}
+
+
+.blog-section img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+h1 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+.blog-section h2 {
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+.blog-section p {
+    margin: 10px 0;
+}
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    overflow-y: auto;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background: #130c2e;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 70%;
+    margin: 0 auto;
+    overflow-y: auto;
+    text-align: center;
+    justify-content: center;
+    position: relative;
+
+}
+
+.close {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.date {
+    white-space: nowrap;
+    text-align: left;
+    font-size: x-small;
+    
+}
+
+</style>
+<body>
+      <!-- header -->
+<header>
+    <div class="header">
+        <div class="contact">
+          <div class="normal">
+            <span><img src="../icon/arrow icon.png" alt="arrow" style="width: 30px;  height: 30px;">Nepal</span>
+
+            <span><img src="../icon/mail iconn.jpg" style="width: 30px;  height: 30px;">Nep@gmail.com</span>
+
+            <span><img src="../icon/call icon.jpg" alt="call" style="width: 30px;  height: 30px;">01-8966740</span>
+                  </div> 
+  
+           <div class="social-contact">
+            <img src="../icon/facebook icon.avif" alt="facebook" style="width: 30px;  height: 30px; margin-right: 10px; gap: 10px; "><!-- inline css -->
+            <img src="../icon/insta icon.webp" alt="Instagram" style="width: 30px;  height: 30px; margin-right: 10px; gap: 10px;">
+            <img src="../icon/linkedin icon.webp" alt="linkedin" style="width: 30px;  height: 30px; margin-right: 10px; gap: 10px;">
+            <img src="../icon/twitter.webp" alt="twitter" style="width: 30px;  height: 30px;">
+                  
+        </div>
+      </div>
+      </div>
+</header>
+      <!-- nav bar -->
+      <div id="navbar">
+        <div class="top-nav">
+          <div class="top-header">
+            <a href="#"><span>ASTRA</span></a>
+          </div>
+          <div class="navmenu">
+            <div class="top-navbar">
+              <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="./blog.html">Blog</a></li>
+                <li><a href="./product.html">Product</a></li>
+                <li><a href="./research.html">Research</a></li>
+                <li><a href="./about_us.html">About Us</a></li>
+              </ul>
+            </div>
+            <div class="top-icons">
+              <img src="../icon/signup.webp" alt="signup" id="signup" style="width: 30px;  height: 30px;"><!-- inline css -->
+              <img src="../icon/cart.webp" alt="cart" id="cartIcon" style="width: 30px;  height: 30px;"><!-- inline css -->
+              
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- VIDEO -->
+
+      <div class="main-menu">
+        <video autoplay loop muted>
+          <source
+            src="../video/video1.mp4",type="video/mp4"/>
+        </video>
+        <div class="text-overlay">
+            Astra and Technology 
+        </div>
+      </div>
+      <!-- BAXA -->
+      <div class="flex-container">
+        
+        <div class="blog-section" onclick="openModal('modal1')">
+            <img src="../image/watch8.jpg" alt="Placeholder Image">
+            <h2> Impact of technology on Watches</h2>
+            <button style="height: 30px; width: auto;"><h6> Click to read more</h6></button>
+
+    
+    </div>
+
+
+  
+  <div class="blog-section" onclick="openModal('modal2')">
+    <img src="../image/watch2.jpg" alt="Placeholder Image">
+    <h2>Consumer Trends</h2>
+    <button style="height: 30px; width: auto;"><h6> Click to read more</h6></button><!-- inline css -->
+
+</div>
+
+
+
+    <div class="blog-section" onclick="openModal('modal3')">
+        <img src="../image/watch6.jpg" alt="Placeholder Image">
+        <h2>The Future: Technological advancements</h2>
+         <button style="height: 30px; width: auto;"><h6> Click to read more</h6></button><!-- inline css -->
+    </div>
+    
+</div>
+
+
+<!-- Modal Structure -->
+<div id="modal1" class="modal">
+<div class="modal-content">
+  <span class="close" onclick="closeModal('modal1')">&times;</span>
+  <h2>Impact of technology on Watches</h2>
+  <img src="../image/watch8.jpg" alt="Placeholder Image">
+  <div class="date">January 22, 2025 | by Jane Smith</div>
+
+  
+  <p>
+    Technology has transformed the watch industry, with smartwatches disrupting traditional markets by offering multifunctionality like fitness tracking and health monitoring. Advanced manufacturing techniques and materials have improved precision, durability, and design, blending tradition with innovation.</br>
+    <b> Positive Impacts:  </b></br>
+- Smartwatches offer multifunctionality, including fitness tracking and health monitoring. </br> 
+- Advanced manufacturing improves precision, efficiency, and scalability.  </br>
+- New materials enhance durability, aesthetics, and performance.  </br>
+- Wider audience appeal through tech-savvy features and hybrid models.  </br>
+- Boost in innovation within both traditional and modern watchmaking.  </br>
+
+<b>Negative Impacts:  </b></br>
+- Decline in demand for traditional mechanical watches among younger consumers.  </br>
+- Increased competition from tech giants affecting smaller watchmakers.  </br>
+- Obsolescence of smartwatches due to rapid tech upgrades. </br> 
+- Loss of artisanal craftsmanship focus in favor of automation.  </br>
+- Environmental concerns from e-waste generated by smart devices.
+  </p>
+</div>
+</div>
+
+<div id="modal2" class="modal">
+<div class="modal-content">
+  <span class="close" onclick="closeModal('modal2')">&times;</span>
+  <h2>Consumer Trends</h2>
+  <img src="../image/watch2.jpg" alt="Placeholder Image" width="350px">
+  <div class="date">January 28, 2025| by Ash </div>
+  <p>
+
+    <b>What Modern Consumers Want</b><br>
+        Shoppers today seek personalization, affordable luxury, and sustainability. They prefer customizable products, stylish yet functional designs, and eco-friendly options that align with their values.<br>
+        
+       <b> Who’s Buying?</b><br>
+        - Millennials & Gen Z: Tech-savvy, budget-conscious, and love innovative, practical products.  <br>
+        - Collectors: Look for timeless, exclusive designs with a story.  <br>
+        - Active Consumers: Want durable gear for their adventurous lifestyles.  
+        <br>
+        Meeting these needs is essential for success. 
+
+        <table>
+          <thead>
+              <tr>
+                  <th>Trend</th>
+                  <th>Description</th>
+                  <th>Consumer Impact</th>
+              </tr>
+          </thead>
+          <tbody>
+              <tr>
+                  <td><strong>Smartwatches</strong></td>
+                  <td>Demand for smartwatches with fitness and health features.</td>
+                  <td>Market growing at 16.5% annually.</td>
+              </tr>
+        
+              <tr>
+                  <td><strong>Sustainability</strong></td>
+                  <td>Consumers want eco-friendly materials like recycled metals.</td>
+                  <td>34% of buyers consider sustainability.</td>
+              </tr>
+              <tr>
+                  <td><strong>Luxury Watches</strong></td>
+                  <td>Continued interest in high-end, collectible watches.</td>
+                  <td>Luxury watch sales to hit $12.9 billion by 2027.</td>
+              </tr>
+              <tr>
+                  <td><strong>Customization</strong></td>
+                  <td>Demand for personalized watches (e.g., custom straps, engraving).</td>
+                  <td>60% are willing to pay more for custom designs.</td>
+              </tr>
+              <tr>
+                  <td><strong>Health Features</strong></td>
+                  <td>Watches with health features like ECG and sleep tracking.</td>
+                  <td>Wearable health tech market growing by 22.6%.</td>
+              </tr>
+              
+          </tbody>
+      </table>
+
+  </p>
+</div>
+</div>
+
+<div id="modal3" class="modal">
+<div class="modal-content">
+  <span class="close" onclick="closeModal('modal3')">&times;</span>
+  <h2>The Future: Technological advancements</h2>
+  <img src="../image/watch6.jpg" alt="Placeholder Image">
+  <div class="date">January 16, 2025| by John Doe</div>
+
+  <p>
+    Launching smart-hybrid, eco-friendly watches that combine traditional designs with AI and IoT for personalized, intuitive experiences.
+              Partnering with tech innovators to ensure our watches are always equipped with the latest advancements and trends.
+             Strengthening customer loyalty through interactive programs, exclusive events, rewards, and heritage campaigns celebrating our brand’s history and craftsmanship.</br><br>
+    <ul>
+      <li><strong>Smart Features</strong>: Combine classic design with tech like fitness tracking and notifications, offering both style and function.</li>
+      <li><strong>Custom Faces</strong>: Allow users to personalize their watch face, making each watch unique to the owner.</li>
+      <li><strong>Longer Battery Life</strong>: Use advanced battery tech like solar power to extend usage, reducing the need for frequent charging.</li>
+      <li><strong>Health Sensors</strong>: Integrate sensors for heart rate, sleep, and activity tracking, making the watch a personal health assistant.</li>
+      <li><strong>Eco-Friendly Materials</strong>: Use sustainable materials like recycled metals or plant-based leather, appealing to eco-conscious consumers.</li>
+  </ul>
+
+  </p>
+</div>
+</div>
+
+<!-- FOOTER -->
+<footer style="height: 5px;">
+<div class="footer">  
+  
+      <p>@ 2025 Watch Store.</p>
+      <div class="Social-media">
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+          <a href="#">Twitter</a>
+      </div>
+    </div>
+
+  </footer>
+<!-- external js -->
+  <script src="../script.js/cart.js"></script>
+  <!-- internal js -->
+  <script>
+    document.getElementById("signup").addEventListener("click", function (){
+    alert("Sign up now to unlock exclusive deals on premium watches that will never go out of..");
+});
+  </script>
+  <!-- JS -->
+<script>
+  function openModal(modalId) {
+  document.getElementById(modalId).style.display = "block";
+  }
+  
+  function closeModal(modalId) {
+  document.getElementById(modalId).style.display = "none";
+  }
+  
+  </script>
+</body>
+</html>

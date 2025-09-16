@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- title -->
+  <title>About Us</title>
+  <!-- external css -->
+  <link rel="stylesheet" href="../style.css/Style.css">
+</head>
+<!-- internal css -->
+<style>
+/* body */
+body {
+    margin: 0;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F8F9FA;
+    color: #222222;
+    font-weight: 400;
+    background-color: black;
+  } 
+  /* image maximum width */
+  img {
+    max-width: 100%;
+  }
+  /* paragraph */
+  p {
+    font-size: 18px;
+    color: black;
+    margin: 0 0 15px;
+    line-height: 1.6;
+  }
+  /* headings */
+  h1, h2, h3 {
+    margin: 0;
+  }
+  h1 {
+    color: black;
+    font-size: 36px;
+    font-size: 80px;
+    
+  }
+  h2 {
+    color: black;
+    font-size: 30px;
+    display: flex;
+    flex-wrap: wrap;
+      font-size: 60px;
+    
+  }
+  h3 {
+    color: black;
+    font-size: 24px;
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 50px;
+    }
+  
+/* section */
+  section {
+    padding: 90px 15px;
+  }
+  a.cta {
+    padding: 10px 30px;
+    text-align: center;
+    text-decoration: none;
+    background-color: maroon;
+    border: 1px solid maroon;
+    border-radius: 25px;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    display: inline-block;
+    box-shadow: gray 0px 7px 19px 0px;
+    transition: all 0.8s ease;
+  }
+  /* hover */
+  a.cta:hover {
+    background-color: salmon;
+    border: 1px solid #3b1215;
+    color: black;
+  }
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    img {
+      padding: 4px;
+      border: 1px solid #bdbdbd;
+      border-radius: 4px;
+    }
+  }
+/* banner */
+  .banner {
+    
+    background-size: cover;
+    h1 {
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+    p {
+      color: white;
+      font-size: 22px;
+      letter-spacing: 1.5px;
+      font-weight: 100;
+      text-shadow: 2px 2px 7px #222222;
+    }
+  } 
+/*  */
+  .first {
+    background-color: #a7a8a8;
+  }
+  
+        h2 {
+          margin: 30px 0 0;
+          display: flex;
+         flex-wrap: wrap;
+            margin: 0;
+          }
+  .contactsection {
+   background-color: gray;
+   border-radius: 10px;
+   box-shadow: 0 4px 6px black;
+   width: 100%;
+   position: absolute;
+   width: 100%;
+   object-fit: cover; 
+}
+.contactsection h2{
+  text-align: center;
+  color: black;
+  font-size: 24px;
+  /* margin-bottom: 10px; */
+}
+.contactsection label{
+  display: block;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 5px;
+}
+.contactsection input[type="text"], .contactsection input[type="email"], .contactsection textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid white;
+    border-radius: 5px;
+    box-sizing: 14px;
+    font-size: 14px;
+}
+.contactsection input[type="radio"]{
+  margin-right: 10px;
+}
+.contactsection .gender-group {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+  align-items: center;
+}
+.contactsection input[type="submit"] {
+    background-color: red;
+    color: white;
+    height: 75px;
+    width: 200px;
+    font-size: 16px;
+    border: black;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.contactsection input[type="submit"]:hover {
+  background-color: royalblue;
+}
+
+  /* General styling for the team container */
+.team-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px; /* Space between cards */
+  padding: 20px;
+  background-color: #ffffff;
+}
+
+/* Styling for each card */
+.card {
+  background-color: rgb(58, 82, 91); 
+  border-radius: 10px; 
+  padding: 20px;
+  text-align: center;
+  width: 250px; 
+  box-shadow: 0 4px 6px rgb(70, 58, 58); /* Subtle shadow */
+  color: #ffffff; 
+  transition: transform 0.3s, box-shadow 0.3s;
+  flex: 1 1 calc(30% - 20px); /* Ensures three cards per row */
+
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Image styling inside the card */
+.card img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%; /* Circle image */
+  border: 3px solid #ffffff; /* White border */
+  margin-bottom: 15px;
+}
+
+/* Styling for the "More Info" button */
+.card button {
+  background-color: #ffffff; /* White button */
+  color: rgb(58, 82, 91); /* text */
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  /* transition: background-color 0.3s, color 0.3s; */
+}
+
+.card button:hover {
+  background-color: rgb(58, 82, 91);
+  color: #ffffff;
+}
+
+    /* Modal background */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.7);
+      justify-content: center;
+      align-items: center;
+      overflow-y: auto;
+      justify-content: center;
+
+  
+    }
+    .modal-content {
+      background: gray;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 70%;
+      margin: 0 auto;
+      overflow-y: auto;
+      text-align: center;
+    }
+    .close {
+      position: absolute;
+      top: 10px;
+      right: 20px;
+      font-size: 24px;
+      cursor: pointer;
+      color:white ;
+    }
+
+</style>
+
+<body>
+      <!-- header -->
+  <header>
+ <div class="header">
+  <div class="contact">
+    <div class="normal">
+      <span><img src="../icon/arrow icon.png" alt="arrow" style="width: 30px;  height: 30px;">Nepal</span>
+
+      <span><img src="../icon/mail iconn.jpg" style="width: 30px;  height: 30px;">Nep@gmail.com</span>
+
+      <span><img src="../icon/call icon.jpg" alt="call" style="width: 30px;  height: 30px;">01-8966740</span>
+            </div> 
+
+     <div class="social-contact">
+      <img src="../icon/facebook icon.avif" alt="facebook" style="width: 30px;  height: 30px; margin-right: 10px; gap: 10px; ">
+      <img src="../icon/insta icon.webp" alt="Instagram" style="width: 30px;  height: 30px; margin-right: 10px; gap: 10px;">
+      <img src="../icon/linkedin icon.webp" alt="linkedin" style="width: 30px;  height: 30px; margin-right: 10px; gap: 10px;">
+      <img src="../icon/twitter.webp" alt="twitter" style="width: 30px;  height: 30px;">
+            
+  </div>
+</div>
+</div>
+</header>
+<!-- nav bar -->
+<div id="navbar">
+  <div class="top-nav">
+    <div class="top-header">
+      <a href="#"><span>ASTRA</span></a>
+    </div>
+    <div class="navmenu">
+      <div class="top-navbar">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="./blog.html">Blog</a></li>
+          <li><a href="./product.html">Product</a></li>
+          <li><a href="./research.html">Research</a></li>
+          <li><a href="./about_us.html">About Us</a></li>
+        </ul>
+      </div>
+      <div class="top-icons">
+        <img src="../icon/signup.webp" alt="signup" id="signup" style="width: 30px;  height: 30px;">
+        <img src="../icon/cart.webp" alt="cart" id="cartIcon" style="width: 30px;  height: 30px;">
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+
+      <!-- banner -->
+  <section class="banner" style="background-image: url(../image/aboutus.jpg);">
+    <div class="container">
+      <h1 style="color: maroon; padding-right: 50%; padding-top: 30%;">About us</h1> <!-- inline css -->
+      <p style="color: black"><i>"At ASTRA, we don't just sell watches-we craft moments, define style, and celebrate the timeless art of keeping time."></i></p>
+    </div>    
+  </section>  
+  <!-- section first -->
+    <section class="first">
+    <div class="container">
+      <p><i><b>Welcome to ASTRA, your ultimate destination for premimum destination for premium watches thatt blend elegance, precision, and style.
+        Our curated collection features a diverse range of high-quality watches, catering to every style, from classic design to every style , from classic designs to modern innovations.
+        Whether you are looking for a sleek everyday accessory, a statement piece for special occasion, or a thoughful gift, ASTRA offers unmatched craftsmanship and impeccable design.
+        With a commitment to quality, customer satisfaction, and affordable luxury, ASTRA is here to ensure you find the perfect watch to complement your journey. 
+      </b></i></p>
+      <!-- to connect discover mor button with research page -->
+      <a class="cta" href="../index.html">Discover more ⟩</a>
+    </div>
+
+    <div class="team-container">
+    <!-- Card 1 -->
+    <div class="card">
+      <img src="../image/3822.jpg" alt="Priya Sharma" style="height: 400px; width: auto;"> <!-- inline css -->
+      <h3>Priya Sharma</h3>
+      <p>CEO & Founder</p>
+      <button onclick="openModal('modal1')">More Info</button>
+    </div>
+
+    
+    <!-- Card 2 -->
+    <div class="card" >
+      <img src="../image/ashlesha.jpeg" alt="Ashlesha Dhungel" style="height: 400px; width: auto;"> <!-- inline css -->
+      <h3>Ashlesha Dhungel</h3>
+      <p>Head of Marketing</p>
+      <button onclick="openModal('modal2')">More Info</button>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card" >
+      <img src="../image/abhi.jpg" alt="Abhi Khadka"style="height: 400px; width: auto;"> <!-- inline css -->
+      <h3>Abhi Khadka</h3>
+      <p>Product Manager</p>
+      <button onclick="openModal('modal3')">More Info</button>
+    </div>
+
+
+    <!-- Card 4 -->
+    <div class="card">
+      <img src="../image/samya.jpg" alt="Samya Pokharel"style="height: 400px; width: auto;"> <!-- inline css -->
+      <h3>Samya Pokharel</h3>
+      <p>COO</p>
+      <button onclick="openModal('modal4')">More Info</button>
+    </div>
+
+
+    <!-- Card 5 -->
+    <div class="card">
+      <img src="../image/pranav.jpg" alt="Pranav Jung Thapa" style="height: 400px; width: auto;"> <!-- inline css -->
+      <h3>Pranav Jung Thapa</h3>
+      <p>Customer Support Lead</p>
+      <button onclick="openModal('modal5')">More Info</button>
+    </div>
+ 
+
+
+ <!-- Modal for Card 1 -->
+ <div id="modal1" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal1')">&times;</span>
+                  <h2><b>Priya Sharma - CEO & Founder</b></h2>
+                  <img src="../image/3822.jpg" alt="priya" style="height:350px; width: auto;">
+                  <p><strong>Education:</strong>MBA in Business Strategy, Islington University</p>
+                  <p><strong>Personal Summary:</strong></p>
+                  <p><i>A visionary leader with more than 10 years of experties in founding and steering successful teach startups. Priya is dedicated to inspiring innovation and cultivating a culture of excellence and collaboration. </i></p>
+                  <p><strong>Experience:</strong></p>
+                  <ul>
+                    <li>CEO & Founder at ASTRA (2025 - Present): Built a globally recognized company with 300% annual growth. </li>
+                    <li>Business Consultant at Global Strategy INC. (2015-2025): Helped Fortyne 500 companies design and implement growth strategies.</li>
+                  </ul>
+                  <p><strong>achievements:</strong></p>
+                  <ul>
+                    <li><i>"Innovator of the Year" award (2025).</i></li>
+                    <li><i>"Tech Leadership in the Modern Age."</i></li>
+                  </ul>
+                  <p><strong>Skills:</strong> Leadership, Innovation, Strategic Planning, Team Building</p>
+                </div>
+        </div>
+      </section>
+  </div>
+  </div>
+</div>
+
+<!-- Modal for Card 2 -->
+  <div id="modal2" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal2')">&times;</span>
+              <h2><b>Ashlesha Dhungel - Head of Marketing</b></h2>
+              <img src="../image/ashlesha.jpeg" alt="Ashlesha Dhungel" style="height:350px; width: auto;">
+              <p><strong>Education:</strong>Master's in Marketing, Islington University</p>
+              <p><strong>Personal Summary:</strong></p>
+              <p><i>A visionary leader with more than 10 years of experties in founding and steering successful teach startups. Priya is dedicated to inspiring innovation and cultivating a culture of excellence and collaboration. </i></p>
+              <p><strong>Experience:</strong></p>
+              <ul>
+                <li>Marketing Head at Astra (2025 - Present): Directed campaigns that boosted brand awareness by 250% and double revenue. </li>
+                <li>Digital Marketing Manager at Bright Ideas Inc (2010-2015)</li>
+              </ul>
+              <p><strong>achievements:</strong></p>
+              <ul>
+                <li><i>"Digital Marketing Experience" award (2021).</i></li>
+                <li><i>Managed a Social media campaign with 10M impressions in one week</i></li>
+              </ul>
+              <p><strong>Skills:</strong>SEO, Brand Management, Content Strategy, Social Media Marketing</p>
+            </div>
+           </div>
+           
+  <!-- Modal for Card 3 -->
+  <div id="modal3" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal3')">&times;</span>
+        <h2><b>Abhi Khadka - Product Manager</b></h2>
+        <img src="../image/abhi.jpg" alt="Abhi" style="height:350px; width: auto;">
+
+                  <p><strong>Education:</strong>Master's in Product Management, Islington University</p>
+                  <p><strong>Personal Summary:</strong></p>
+                  <p><i>A visionary leader with more than 10 years of experties in founding and steering successful teach startups. Priya is dedicated to inspiring innovation and cultivating a culture of excellence and collaboration. </i></p>
+                  <p><strong>Experience:</strong></p>
+                  <ul>
+                    <li>Product Manager at ASTRA (2025 - present): Launch three flagship product with 95% customer satisfaction.</li>
+                    <li>Assosiate Product Manager at InnovativeHub (2009-2012)</li>
+                  </ul>
+                  <p><strong>achievements:</strong></p>
+                  <ul>
+                    <li><i>Led the development of an award-winning product in 2023</li>
+                    <li><i>Patented two innovative features improving app usability</i></li>
+                  </ul>
+                  <p><strong>Skills:</strong>UX Design, Agile Methodologies, Product Development, Data Analytics</p>
+                </div>
+               </div>
+    
+    </p>
+    </div>
+  </div>
+
+  <!-- Modal for Card 4 -->
+  <div id="modal4" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal4')">&times;</span>
+        <h2><b>Samya Pokharel - COO</b></h2>
+        <img src="../image/samya.jpg" alt="samya" style="height:350px; width: auto;">
+
+        <p><strong>Education:</strong>Bachelor's in Operations Management, Islington University</p>
+        <p><strong>Personal Summary:</strong></p>
+        <p><i>A visionary leader with more than 10 years of experties in founding and steering successful teach startups. Priya is dedicated to inspiring innovation and cultivating a culture of excellence and collaboration. </i></p>
+        <p><strong>Experience:</strong></p>
+        <ul>
+          <li>COO at ASTRA (2025 - Present): Implemented strategies that reduced operational costs by 20% while increasing productivity</li>
+          <li>Logistics Manager at Supply Chain Solutions (2010-2014)</li>
+        </ul>
+        <p><strong>achievements:</strong></p>
+        <ul>
+          <li><i>"Outstanding COO Award"(2025).</li>
+          <li><i>Patented two innovative features improving app usability</i></li>
+        </ul>
+        <p><strong>Skills:</strong>Process Optimization, Leadership,Risk Analysis, Operations Management</p>
+      </div>
+     </div>  
+    </div>
+  </div>
+
+  <!-- Modal for Card 5 -->
+  <div id="modal5" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal5')">&times;</span>
+        <h2><b>Pranav Jung Thapa - Customer Support Lead</b></h2>
+        <img src="../image/pranav.jpg" alt="Pranav" style="height:350px; width: auto;">
+
+              <p><strong>Education:</strong>Bachelor's in Communication, Islington University</p>
+              <p><strong>Personal Summary:</strong></p>
+              <p><i>A visionary leader with more than 10 years of experties in founding and steering successful teach startups. Priya is dedicated to inspiring innovation and cultivating a culture of excellence and collaboration. </i></p>
+              <p><strong>Experience:</strong></p>
+              <ul>
+                <li>Customer Support Lead at ASTRA (2025 - Present): Increased customer satisfaction score by 45% through revamped support strategies. </li>
+                <li>Support Specialist at Friendly Services(2015-2019)</li>
+              </ul>
+              <p><strong>achievements:</strong></p>
+              <ul>
+                <li><i>"Customer Champion Award"(2022).</li>
+                <li><i>Implemented a knowledge base reducing support tickets by 25%</i></li>
+              </ul>
+              <p><strong>Skills:</strong>Conflict Resolution, Leadership, Customer Relationship Management </p>
+            </div>
+          </div>
+
+  
+     <!-- contact us section -->
+  </section>  
+  <section class="contactsection" style="background-color: #a7a8a8">
+    <div class="container">
+      <h2 style="text-align: center; text-decoration: underline;"><b>Contact Us:</b></h2>
+      
+        <form name="messageForm" id="contactform" onsubmit="validateForm()">
+          <label>Name: </label>
+          <input type="text" name="name">
+          <br><br>
+          <label>Email: </label>
+          <input type="email" name="email">
+          <br><br>
+          <label>Gender: </label>
+          <input type="radio" name="genderDetails" value="male" checked>Male
+          <input type="radio" name="genderDetails" value="female">Female
+          <br><br>
+          <label>Message:</label>
+          <br>
+          <textarea rows="9" cols="19" name="message" placeholder="messagehere"></textarea>
+          <br>
+          <input type="submit" value="Submit Button">
+      </form>
+      
+    </div>
+  </section>
+<!-- footer -->
+  <footer style="padding: 4%;">
+      <p style="color: #fff;">@ 2025 Watch Store.</p>
+      <div class="Social-media">
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+          <a href="#">Twitter</a>
+      </div>
+  </footer> 
+ <!-- external js -->
+  <script src="../script.js/cart.js"></script>
+  <!-- internal js -->
+  <script>
+    // for sign up icon pop up
+    document.getElementById("signup").addEventListener("click", function (){
+    alert("Sign up now to unlock exclusive deals on premium watches that will never go out of..");
+});
+  </script>
+
+  <!-- js for contact form -->
+  <script type="text/javascript">
+    function validateForm()
+    {
+        var Name = document.forms["messageForm"]["name"].value;
+        var Email = document.forms["messageForm"]["email"].value;
+        var Gender = document.forms["messageForm"]["genderDetails"];
+        var Message = document.forms["messageForm"]["message"].value;
+        var sectionGender = "";
+        for (var i =0; i<Gender.length; i++){
+          if (Gender[i].checked){
+            selectGender = Gender[i].value;
+          }
+        }
+
+        //alert(messageDetails);
+        if (Name == "" || Email == "" || Message== "")
+        {
+            alert("Empty fields are present!!! Please enter the values...");
+            return false;
+        }
+
+        else
+        {
+            alert("Thank you for your feedback!!!")
+            return true;
+        }
+    }
+</script>
+<!-- internal js for description -->
+<script>
+  function openModal(modalId) {
+document.getElementById(modalId).style.display = "block";
+}
+
+function closeModal(modalId) {
+document.getElementById(modalId).style.display = "none";
+}
+
+</script>
+
+</body>
+</html>
